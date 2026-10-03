@@ -1,18 +1,281 @@
-# 💫 About Me:
-<br><br>🔭 I’m currently working on: Completing a Machine Learning Internship at Arch Technologies and developing Aksa Nexus Finance AI Pro (v2).<br><br>🌱 I completed the learning: Advanced Neural Networks and Dimensionality Reduction (PCA) through the KPIT AI & ML course.<br><br>👯 I’m looking to collaborate on: Humanitarian technology initiatives and IEEE Student Branch projects.<br><br>🤝 I’m looking for help with: Scaling AI-driven financial applications and managing large-scale student volunteer groups.<br><br>💬 Ask me about: Python, Data Analysis, and my experience leading a team of six volunteers.<br><br>⚡ Fun fact: I am the Founding Director of the IEEE AWKUM Student Branch and maintain a 3.7 GPA.
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0B3C5D,25:00629B,50:1E88E5,75:42A5F5,100:90CAF9&text=Akbar%20Ali&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20%26%20Machine%20Learning%20Engineer%20%7C%20Founding%20Director%20IEEE%20AWKUM&descAlignY=58" />
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/devilpathany_30724) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/theakbaraliofficial) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/aksanexus7) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aksanexus7) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@aksanexus7) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/arianexus7) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:theakbaraliofficial@gmail.com) 
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=28&duration=3000&pause=1000&color=42A5F5&center=true&vCenter=true&width=900&lines=Aspiring+AI+%26+Machine+Learning+Engineer;Deep+Learning%2C+NLP+%26+Generative+AI;Python+Developer+%26+Data+Analyst;Founding+Director%2C+IEEE+AWKUM+Student+Branch;Building+AI-Driven+Financial+Applications" />
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=aksanexus77&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=aksanexus77&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=aksanexus77&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br/>
+
+![](https://img.shields.io/badge/BS%20Computer%20Science-AWKUM%20Mardan-00629B?style=for-the-badge)
+![](https://img.shields.io/badge/CGPA-3.55%2F4.00-1E88E5?style=for-the-badge)
+![](https://img.shields.io/badge/IEEE-Member-0B3C5D?style=for-the-badge&logo=ieee&logoColor=white)
+
+<br/>
+
+![](https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-0B3C5D?style=for-the-badge)
+
+<a href="https://linkedin.com/in/aksanexus7">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-00629B?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:TheAkbarAliOfficial@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-1E88E5?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/AksaNexus77">
+<img src="https://img.shields.io/badge/GitHub-Follow-0B3C5D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/>
+
+![](https://komarev.com/ghpvc/?username=AksaNexus77&style=for-the-badge&color=00629B)
+![](https://img.shields.io/github/followers/AksaNexus77?style=for-the-badge&color=1E88E5)
+![](https://img.shields.io/github/stars/AksaNexus77?affiliations=OWNER&style=for-the-badge&color=42A5F5)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=aksanexus77&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# About Me
+
+I'm a Computer Science undergraduate at AWKUM Mardan (2023 to 2027) with a strong focus on AI and Machine Learning. I work with Python, deep learning, NLP and generative AI, and I like turning data into solutions that actually get used.
+
+Right now I'm completing a Machine Learning internship at Arch Technologies and building **Aksa Nexus Finance AI Pro (v2)**, an AI-driven financial application. Outside of code, I'm the Founding Director of the IEEE AWKUM Student Branch where I lead a team of six volunteers.
+
+### Open To
+
+- Machine Learning and AI Internships
+- Entry-level AI / ML Engineering roles
+- Data Analysis projects
+- Humanitarian technology initiatives
+- IEEE Student Branch collaborations
+
+---
+
+# Tech Stack
+
+## Languages
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,r,js,html,css" />
+</p>
+
+## AI / ML and Data
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,pandas,numpy" />
+</p>
+
+## Databases
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+</p>
+
+## Tools and Cloud
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda,docker,aws,azure" />
+</p>
+
+---
+
+# AI / ML Expertise
+
+| Domain | Details |
+|--------|---------|
+| Machine Learning | Supervised and Unsupervised Learning, Classification, Regression |
+| Model Optimization | Model Evaluation, Hyperparameter Tuning, Cross-validation |
+| Deep Learning | Neural Networks, Object Detection, TensorFlow, PyTorch |
+| NLP and Generative AI | LangChain, LLMs, Retrieval-based Systems, Word2Vec, TF-IDF |
+| Data Analysis | Pandas, NumPy, Matplotlib, Data Cleaning and Visualization |
+| Databases | MySQL, SQL Server |
+
+---
+
+# Featured Projects
+
+<details>
+<summary><b>Aksa Nexus Finance AI Pro (v2)</b></summary>
+
+### Overview
+
+An AI-driven financial application built to scale. Currently in active development.
+
+| Detail | Info |
+|--------|------|
+| Focus | AI-powered financial analysis |
+| Language | Python |
+| Status | In development |
+
+</details>
+
+<details>
+<summary><b>Object Detection and Tracking</b></summary>
+
+### Overview
+
+Real-time object monitoring across video frames using deep learning.
+
+| Detail | Info |
+|--------|------|
+| Stack | Python, OpenCV, YOLO, TensorFlow / PyTorch |
+| Focus | Real-time detection and tracking |
+| Highlight | Maintains accuracy and identity persistence in complex environments |
+
+</details>
+
+<details>
+<summary><b>HR Policy Q&A Agent</b></summary>
+
+### Overview
+
+An agent that answers internal HR queries using retrieval-based methods.
+
+| Detail | Info |
+|--------|------|
+| Stack | Python, LangChain, NLP, LLMs |
+| Focus | Retrieval-based question answering |
+| Highlight | Parses complex HR documents into accurate, user-friendly answers |
+
+</details>
+
+<details>
+<summary><b>Text Classification and Sentiment Analysis (Amazon Feedback)</b></summary>
+
+### Overview
+
+Categorizes large-scale customer feedback and extracts sentiment trends.
+
+| Detail | Info |
+|--------|------|
+| Stack | Python, Word2Vec, TF-IDF, Scikit-learn |
+| Focus | NLP and feature engineering |
+| Highlight | Optimized feature extraction with Word2Vec and TF-IDF |
+
+</details>
+
+<details>
+<summary><b>Cancer Prediction Model | GIKI University Hackathon</b></summary>
+
+### Overview
+
+A team-built ML model that detects cancer patterns in medical datasets.
+
+| Detail | Info |
+|--------|------|
+| Stack | Python, Scikit-learn, Pandas, NumPy |
+| Focus | Preprocessing, feature engineering, model training |
+| Highlight | Delivered a working prototype within limited hackathon time |
+
+</details>
+
+---
+
+# Experience and Leadership
+
+## Machine Learning Intern | Arch Technologies
+
+**Present**
+
+Working on machine learning tasks and applying model development, evaluation and tuning in a professional setting.
+
+## Founding Director | IEEE AWKUM Student Branch
+
+Founded and lead the IEEE Student Branch at AWKUM, managing a team of six volunteers and driving technical and community initiatives.
+
+---
+
+# Education
+
+| Degree | Institution | Period | Result |
+|--------|-------------|--------|--------|
+| BS Computer Science | AWKUM, Mardan | 2023 to 2027 | CGPA 3.55 / 4.00 |
+| Intermediate (FSc) | King's College TMG, Timergara | 2020 to 2022 | 894 / 1100 |
+| Matriculation | Danish Public School, Biyari, Timergara | 2018 to 2020 | 958 / 1100 |
+
+---
+
+# Certifications
+
+| Certification | Issuer | Year |
+|---------------|--------|------|
+| Introduction to AI | Google, IBM and Analytics Vidhya | 2025 |
+| Introduction to ML | IBM and Analytics Vidhya | 2025 |
+| AI Engineer | 365 Data Science | 2025 |
+| ML Engineer | 365 Data Science | 2025 |
+| Generative AI | UETIANS (with Pak Angle, Aspire Pakistan, iCodeGuru, NCEAC, HEC) | 2025 |
+| NeoHacks GIKI Edition Hackathon | GIKI | 2025 |
+| Advanced Neural Networks and PCA | KPIT AI and ML Course | Completed |
+
+---
+
+# GitHub Analytics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.shion.dev/api?username=aksanexus77&theme=dark&hide_border=true&show_icons=true"/>
+
+<img height="180em" src="https://streak-stats.demolab.com/?user=aksanexus77&theme=dark&hide_border=true"/>
+
+<img height="180em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=aksanexus77&theme=dark&hide_border=true&layout=compact"/>
+
+</div>
+
+---
+
+# Current Focus
+
+```yaml
+Working_On:
+  - Machine Learning Internship at Arch Technologies
+  - Aksa Nexus Finance AI Pro (v2)
+
+Learning:
+  - Advanced Neural Networks
+  - Dimensionality Reduction (PCA)
+  - Generative AI and LLM applications
+
+Looking_To_Collaborate_On:
+  - Humanitarian technology initiatives
+  - IEEE Student Branch projects
+
+Looking_For_Help_With:
+  - Scaling AI-driven financial applications
+  - Managing large student volunteer groups
+
+Ask_Me_About:
+  - Python
+  - Data Analysis
+  - Leading a team of six volunteers
+```
+
+---
+
+# Connect
+
+<div align="center">
+
+<a href="mailto:TheAkbarAliOfficial@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-TheAkbarAliOfficial%40gmail.com-00629B?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/aksanexus7">
+<img src="https://img.shields.io/badge/LinkedIn-Akbar%20Ali-1E88E5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/AksaNexus77">
+<img src="https://img.shields.io/badge/GitHub-AksaNexus77-0B3C5D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+*"Building intelligent systems that solve real problems."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0B3C5D,25:00629B,50:1E88E5,75:42A5F5,100:90CAF9"/>
+
+</div>
