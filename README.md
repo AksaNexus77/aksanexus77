@@ -1,281 +1,152 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0B3C5D,25:00629B,50:1E88E5,75:42A5F5,100:90CAF9&text=Akbar%20Ali&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20%26%20Machine%20Learning%20Engineer%20%7C%20Founding%20Director%20IEEE%20AWKUM&descAlignY=58" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=28&duration=3000&pause=1000&color=42A5F5&center=true&vCenter=true&width=900&lines=Aspiring+AI+%26+Machine+Learning+Engineer;Deep+Learning%2C+NLP+%26+Generative+AI;Python+Developer+%26+Data+Analyst;Founding+Director%2C+IEEE+AWKUM+Student+Branch;Building+AI-Driven+Financial+Applications" />
-
-<br/>
-
-![](https://img.shields.io/badge/BS%20Computer%20Science-AWKUM%20Mardan-00629B?style=for-the-badge)
-![](https://img.shields.io/badge/CGPA-3.55%2F4.00-1E88E5?style=for-the-badge)
-![](https://img.shields.io/badge/IEEE-Member-0B3C5D?style=for-the-badge&logo=ieee&logoColor=white)
-
-<br/>
-
-![](https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-0B3C5D?style=for-the-badge)
-
-<a href="https://linkedin.com/in/aksanexus7">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-00629B?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:TheAkbarAliOfficial@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-1E88E5?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/AksaNexus77">
-<img src="https://img.shields.io/badge/GitHub-Follow-0B3C5D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/>
-
-![](https://komarev.com/ghpvc/?username=AksaNexus77&style=for-the-badge&color=00629B)
-![](https://img.shields.io/github/followers/AksaNexus77?style=for-the-badge&color=1E88E5)
-![](https://img.shields.io/github/stars/AksaNexus77?affiliations=OWNER&style=for-the-badge&color=42A5F5)
-
-</div>
-
----
-
-# About Me
-
-I'm a Computer Science undergraduate at AWKUM Mardan (2023 to 2027) with a strong focus on AI and Machine Learning. I work with Python, deep learning, NLP and generative AI, and I like turning data into solutions that actually get used.
-
-Right now I'm completing a Machine Learning internship at Arch Technologies and building **Aksa Nexus Finance AI Pro (v2)**, an AI-driven financial application. Outside of code, I'm the Founding Director of the IEEE AWKUM Student Branch where I lead a team of six volunteers.
-
-### Open To
-
-- Machine Learning and AI Internships
-- Entry-level AI / ML Engineering roles
-- Data Analysis projects
-- Humanitarian technology initiatives
-- IEEE Student Branch collaborations
-
----
-
-# Tech Stack
-
-## Languages
-
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,r,js,html,css" />
+  <a href="https://github.com/AksaNexus77">
+    <img src="https://avatars.githubusercontent.com/u/174234989?v=4&amp;s=320" width="160" height="160" alt="Akbar Ali" />
+  </a>
 </p>
 
-## AI / ML and Data
+<h1 align="center">Akbar Ali</h1>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,pandas,numpy" />
+  <strong>BS Artificial Intelligence Student · Aspiring AI/ML Engineer</strong><br />
+  Abdul Wali Khan University Mardan (AWKUM) · Expected Graduation 2027
 </p>
-
-## Databases
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+  <em>Learning to build practical AI systems — from machine learning models and LLM fundamentals to hardware-connected digital twins.</em>
 </p>
 
-## Tools and Cloud
+## About Me
+
+I'm an Artificial Intelligence undergraduate at **Abdul Wali Khan University Mardan (AWKUM)**, expected to graduate in **2027**. I'm drawn to the practical side of AI: turning machine learning ideas into working systems, testing what holds up, and understanding why it works.
+
+I learn best by building. So far that has meant a room-cooling digital twin that connects Arduino hardware, a Python API, and a Unity visualization; an occupancy-prediction workflow with scikit-learn and Streamlit; and from-scratch implementations of n-gram language models and word embeddings. Alongside my studies, I'm part of IEEE AWKUM Student Branch, Afrium, and DAISC Pakistan, where I learn alongside other students in technical communities.
+
+## Current Focus
+
+| Area | What I'm exploring |
+| --- | --- |
+| **Artificial Intelligence & Machine Learning** | End-to-end workflows: data generation, exploratory analysis, model training, evaluation, and a usable Streamlit interface. |
+| **Large Language Models** | The fundamentals from scratch — n-gram language models, text generation, cosine similarity, and Word2Vec-style embeddings. |
+| **Neural Networks & Deep Learning** | Model implementation and training practice with PyTorch and LSTM notebooks. |
+| **Python Programming** | Writing self-contained implementations and scripts for data workflows, APIs, and language-model fundamentals. |
+| **Practical AI Applications** | Connecting models to interfaces and hardware: Flask APIs, Streamlit dashboards, Arduino sensors, and Unity visualization. |
+
+## Featured Projects
+
+### S2Cool Digital Twin
+
+An end-to-end **room-cooling digital twin** that links an Arduino Uno, a Python Flask bridge, and a Unity 6 visualization. Two DS18B20 sensors stream temperature readings into a REST API that computes comfort status and fan recommendations, and fan commands travel back to a 4-wire PWM fan and an L298N-driven heater with a 40 °C safety cutoff.
+
+- **Hardware & firmware:** dual-sensor averaging every two seconds, PWM fan speeds (`OFF`, `LOW`, `MEDIUM`, `HIGH`), and automatic heater control with a 40 °C safety cutoff.
+- **Backend:** Flask REST API (`/data`, `/updateFan`) with a background serial bridge and a hardware-free simulator mode for development without the board.
+- **Visualization & docs:** Unity 6 room scene with twin fans, live readings overlay, and fan-speed controls, plus wiring and API references.
+
+`Python` · `Flask` · `pyserial` · `Arduino (C++)` · `Unity 6` · `REST API`
+
+*Team lead on the project.* **[View repository →](https://github.com/AksaNexus77/S2Cool_Digital_Twin)**
+
+### Smart Campus Resource Optimizer
+
+An AI-powered **library occupancy predictor** built with Python, scikit-learn, and Streamlit. Given a date and hour, a Random Forest regressor estimates how many people will be in the campus library, and the app turns that prediction into a 24-hour forecast, a weekly planner heatmap, an exam-vs-normal comparison, and study-time recommendations.
+
+- **Pipeline:** synthetic dataset generation (8,784 hourly rows), EDA, feature engineering, model training, and a five-tab Streamlit app with interactive Altair charts.
+- **Evaluation:** random 80/20 split, chronological hold-out, and 5-fold expanding-window time-series cross-validation, with lineage metadata stored alongside the model.
+- **Engineering quality:** 30 unit tests, 34 integration checks, and a GitHub Actions CI matrix covering Python 3.11–3.13.
+
+`Python` · `scikit-learn` · `pandas` · `NumPy` · `Streamlit` · `Altair`
+
+*Built for the KPIT Python & Data Science Course; trained and evaluated on synthetic data.* **[View repository →](https://github.com/AksaNexus77/smart-campus-resource-optimizer)**
+
+### LLM Training
+
+A learning-by-building repository that implements **the foundations of large language models from scratch** in Python. Each script is self-contained and focuses on one concept with small, illustrative examples.
+
+- **N-gram language models:** bigram, trigram, and higher-order n-gram count and probability models, with text generation by weighted sampling.
+- **Embeddings & similarity:** Word2Vec-style training with negative sampling in NumPy (30-dimensional vectors, 80 epochs), cosine similarity, and most-similar-word lookup; the final script also compares against pre-trained GloVe vectors via Gensim.
+- **Vectorized scoring:** NumPy matrix multiplication versus explicit loops for large vocabulary similarity search.
+
+`Python` · `NumPy` · `Word2Vec` · `N-grams` · `Gensim`
+
+**[View repository →](https://github.com/AksaNexus77/LLM_Training)**
+
+## Technical Skills
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda,docker,aws,azure" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cpp,html,css,js,sklearn,pytorch,flask,arduino,unity,git,github&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=py,cpp,html,css,js,sklearn,pytorch,flask,arduino,unity,git,github&amp;theme=light" alt="Python, C++, HTML, CSS, JavaScript, scikit-learn, PyTorch, Flask, Arduino, Unity, Git, GitHub" />
+  </picture>
 </p>
 
----
-
-# AI / ML Expertise
-
-| Domain | Details |
-|--------|---------|
-| Machine Learning | Supervised and Unsupervised Learning, Classification, Regression |
-| Model Optimization | Model Evaluation, Hyperparameter Tuning, Cross-validation |
-| Deep Learning | Neural Networks, Object Detection, TensorFlow, PyTorch |
-| NLP and Generative AI | LangChain, LLMs, Retrieval-based Systems, Word2Vec, TF-IDF |
-| Data Analysis | Pandas, NumPy, Matplotlib, Data Cleaning and Visualization |
-| Databases | MySQL, SQL Server |
-
----
-
-# Featured Projects
-
-<details>
-<summary><b>Aksa Nexus Finance AI Pro (v2)</b></summary>
-
-### Overview
-
-An AI-driven financial application built to scale. Currently in active development.
-
-| Detail | Info |
-|--------|------|
-| Focus | AI-powered financial analysis |
-| Language | Python |
-| Status | In development |
-
-</details>
-
-<details>
-<summary><b>Object Detection and Tracking</b></summary>
-
-### Overview
-
-Real-time object monitoring across video frames using deep learning.
-
-| Detail | Info |
-|--------|------|
-| Stack | Python, OpenCV, YOLO, TensorFlow / PyTorch |
-| Focus | Real-time detection and tracking |
-| Highlight | Maintains accuracy and identity persistence in complex environments |
-
-</details>
-
-<details>
-<summary><b>HR Policy Q&A Agent</b></summary>
-
-### Overview
-
-An agent that answers internal HR queries using retrieval-based methods.
-
-| Detail | Info |
-|--------|------|
-| Stack | Python, LangChain, NLP, LLMs |
-| Focus | Retrieval-based question answering |
-| Highlight | Parses complex HR documents into accurate, user-friendly answers |
-
-</details>
-
-<details>
-<summary><b>Text Classification and Sentiment Analysis (Amazon Feedback)</b></summary>
-
-### Overview
-
-Categorizes large-scale customer feedback and extracts sentiment trends.
-
-| Detail | Info |
-|--------|------|
-| Stack | Python, Word2Vec, TF-IDF, Scikit-learn |
-| Focus | NLP and feature engineering |
-| Highlight | Optimized feature extraction with Word2Vec and TF-IDF |
-
-</details>
-
-<details>
-<summary><b>Cancer Prediction Model | GIKI University Hackathon</b></summary>
-
-### Overview
-
-A team-built ML model that detects cancer patterns in medical datasets.
-
-| Detail | Info |
-|--------|------|
-| Stack | Python, Scikit-learn, Pandas, NumPy |
-| Focus | Preprocessing, feature engineering, model training |
-| Highlight | Delivered a working prototype within limited hackathon time |
-
-</details>
-
----
-
-# Experience and Leadership
-
-## Machine Learning Intern | Arch Technologies
-
-**Present**
-
-Working on machine learning tasks and applying model development, evaluation and tuning in a professional setting.
-
-## Founding Director | IEEE AWKUM Student Branch
-
-Founded and lead the IEEE Student Branch at AWKUM, managing a team of six volunteers and driving technical and community initiatives.
-
----
-
-# Education
-
-| Degree | Institution | Period | Result |
-|--------|-------------|--------|--------|
-| BS Computer Science | AWKUM, Mardan | 2023 to 2027 | CGPA 3.55 / 4.00 |
-| Intermediate (FSc) | King's College TMG, Timergara | 2020 to 2022 | 894 / 1100 |
-| Matriculation | Danish Public School, Biyari, Timergara | 2018 to 2020 | 958 / 1100 |
-
----
-
-# Certifications
-
-| Certification | Issuer | Year |
-|---------------|--------|------|
-| Introduction to AI | Google, IBM and Analytics Vidhya | 2025 |
-| Introduction to ML | IBM and Analytics Vidhya | 2025 |
-| AI Engineer | 365 Data Science | 2025 |
-| ML Engineer | 365 Data Science | 2025 |
-| Generative AI | UETIANS (with Pak Angle, Aspire Pakistan, iCodeGuru, NCEAC, HEC) | 2025 |
-| NeoHacks GIKI Edition Hackathon | GIKI | 2025 |
-| Advanced Neural Networks and PCA | KPIT AI and ML Course | Completed |
-
----
-
-# GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.shion.dev/api?username=aksanexus77&theme=dark&hide_border=true&show_icons=true"/>
-
-<img height="180em" src="https://streak-stats.demolab.com/?user=aksanexus77&theme=dark&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=aksanexus77&theme=dark&hide_border=true&layout=compact"/>
-
-</div>
-
----
-
-# Current Focus
-
-```yaml
-Working_On:
-  - Machine Learning Internship at Arch Technologies
-  - Aksa Nexus Finance AI Pro (v2)
-
-Learning:
-  - Advanced Neural Networks
-  - Dimensionality Reduction (PCA)
-  - Generative AI and LLM applications
-
-Looking_To_Collaborate_On:
-  - Humanitarian technology initiatives
-  - IEEE Student Branch projects
-
-Looking_For_Help_With:
-  - Scaling AI-driven financial applications
-  - Managing large student volunteer groups
-
-Ask_Me_About:
-  - Python
-  - Data Analysis
-  - Leading a team of six volunteers
-```
-
----
-
-# Connect
-
-<div align="center">
-
-<a href="mailto:TheAkbarAliOfficial@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-TheAkbarAliOfficial%40gmail.com-00629B?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/aksanexus7">
-<img src="https://img.shields.io/badge/LinkedIn-Akbar%20Ali-1E88E5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/AksaNexus77">
-<img src="https://img.shields.io/badge/GitHub-AksaNexus77-0B3C5D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-*"Building intelligent systems that solve real problems."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0B3C5D,25:00629B,50:1E88E5,75:42A5F5,100:90CAF9"/>
-
-</div>
+I'm early in my engineering journey, so this reflects where each skill is actually used rather than a proficiency score.
+
+| Level | Technologies |
+| --- | --- |
+| **Applied in projects** | Python · scikit-learn · pandas · NumPy · Flask · Streamlit · Altair · Matplotlib · Seaborn · Jupyter Notebook · Gensim · C++ (Arduino firmware) |
+| **Familiar** | C++ · HTML · CSS · JavaScript |
+| **Learning** | PyTorch · CNNs · LSTMs |
+| **Tools & workflow** | Git · GitHub · GitHub Actions · VS Code · Arduino IDE · Unity 6 |
+
+## Leadership & Organizations
+
+Alongside my studies, I'm involved with student and technical communities:
+
+| Organization | Role |
+| --- | --- |
+| [IEEE AWKUM Student Branch](https://www.linkedin.com/company/ieeeawkum/) | Founding Director · General Secretary |
+| [Afrium](https://www.afrium.agency/) | Founding Campus Ambassador |
+| [DAISC Pakistan](https://www.linkedin.com/company/daisc-pk-dream-ai-student-community/) | Campus Ambassador |
+
+## Education
+
+| Institution | Degree | Expected Graduation |
+| --- | --- | --- |
+| Abdul Wali Khan University Mardan (AWKUM) | Bachelor of Science in Artificial Intelligence | 2027 |
+
+## Certifications
+
+| Certification | Provider | Completed |
+| --- | --- | --- |
+| Introduction to Artificial Intelligence | IBM · Coursera | January 2025 |
+| Generative AI for Customer Support | IBM · Coursera | January 2025 |
+| Google AI Essentials | Google · Coursera | January 2025 |
+
+## GitHub Statistics
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=AksaNexus77&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark&amp;rank_icon=github&amp;hide=contribs,issues" />
+    <img src="https://github-readme-stats.vercel.app/api?username=AksaNexus77&amp;show_icons=true&amp;hide_border=true&amp;theme=default&amp;rank_icon=github&amp;hide=contribs,issues" height="165" alt="Akbar Ali's GitHub statistics" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=AksaNexus77&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark&amp;langs_count=6" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AksaNexus77&amp;layout=compact&amp;hide_border=true&amp;theme=default&amp;langs_count=6" height="165" alt="Most used languages across public repositories" />
+  </picture>
+</p>
+
+## Contribution Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=AksaNexus77&amp;hide_border=true&amp;theme=github-dark" />
+    <img src="https://streak-stats.demolab.com/?user=AksaNexus77&amp;hide_border=true&amp;theme=default" alt="Akbar Ali's contribution streak and totals" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AksaNexus77">
+    <img src="https://ghchart.rshah.org/3b82f6/AksaNexus77" width="100%" alt="Akbar Ali's GitHub contribution chart for the last year" />
+  </a>
+</p>
+
+## Contact
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/aksanexus7"><img src="https://img.shields.io/badge/LinkedIn-Akbar%20Ali-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:akbaralillc02@gmail.com"><img src="https://img.shields.io/badge/Email-akbaralillc02%40gmail.com-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/AksaNexus77"><img src="https://img.shields.io/badge/GitHub-AksaNexus77-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+</p>
+
+<p align="center">
+  <sub>Feel free to reach out about AI/ML projects, collaboration, or student tech communities.</sub>
+</p>
