@@ -133,3 +133,70 @@ A learning-by-building repository that implements **language-model foundations f
 
 **[View repository →](https://github.com/AksaNexus77/LLM_Training)**
 </details>
+
+## Certifications
+
+<p align="center"><sub>Coursera · January 2025</sub></p>
+
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=IBM&amp;message=Introduction%20to%20Artificial%20Intelligence&amp;color=4C1D95&amp;labelColor=1E1B4B&amp;style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTIzLjU0NCAxNS45OTNjLjAzOCAwIC4wNi0uMDE3LjA2LS4wNTN2LS4wMzZjMC0uMDM1LS4wMjItLjA1Mi0uMDYtLjA1MmgtLjA5di4xNHptLS4wOS4yNjJoLS4xMjF2LS40OThoLjIyNWMuMTEyIDAgLjE2OS4wNjYuMTY5LjE1NyAwIC4wNzktLjAzNi4xMjktLjA5LjE1bC4xMTEuMTloLS4xMzNsLS4wOTItLjE3aC0uMDd6bS40MzQtLjIyMnYtLjA2MmMwLS4yLS4xNTctLjM1Ny0uMzYzLS4zNTdhLjM1NS4zNTUgMCAwMC0uMzYzLjM1N3YuMDYyYzAgLjIuMTU2LjM1OC4zNjMuMzU4YS4zNTUuMzU1IDAgMDAuMzYzLS4zNTh6bS0uODM4LS4wM2MwLS4yOC4yMTItLjQ5Mi40NzUtLjQ5Mi4yNjQgMCAuNDc1LjIxMy40NzUuNDkxIDAgLjI3OS0uMjExLjQ5MS0uNDc1LjQ5MWEuNDc3LjQ3NyAwIDAxLS40NzUtLjQ5ek0xNi4yMSA4LjEzbC0uMjE2LS42MjRoLTMuNTZ2LjYyNHptLjQxMyAxLjE5bC0uMjE2LS42MjNoLTMuOTczdi42MjR6bTIuNjUgNy4xNDdoMy4xMDd2LS42MjRoLTMuMTA4em0wLTEuMTkyaDMuMTA3di0uNjIzaC0zLjEwOHptMC0xLjE5aDEuODY0di0uNjI0aC0xLjg2NXptMC0xLjE5MWgxLjg2NHYtLjYyNGgtMS44NjV6bTAtMS4xOTFoMS44NjR2LS42MjRoLTMuNTU1bC0uMTc1LjUwNC0uMTc1LS41MDRoLTMuNTU1di42MjRoMS44NjV2LS41NzRsLjIuNTc0aDMuMzNsLjItLjU3NHptMS44NjQtMS44MTVoLTMuMTQybC0uMjE3LjYyNGgzLjM1OXptLTcuNDYgMy4wMDZoMS44NjV2LS42MjRoLTEuODY1em0wIDEuMTloMS44NjV2LS42MjNoLTEuODY1em0tMS4yNDMgMS4xOTFoMy4xMDh2LS42MjNoLTMuMTA4em0wIDEuMTkyaDMuMTA4di0uNjI0aC0zLjEwOHptNi4zODYtOC45NjFsLS4yMTYuNjI0aDMuNzc2di0uNjI0em0tLjYyOSAxLjgxNWg0LjE5di0uNjI0aC0zLjk3NHptLTQuNTE0IDEuMTloMy4zNTlsLS4yMTYtLjYyM2gtMy4xNDN6bTIuNDgyIDIuMzgzaDIuNDk2bC4yMTgtLjYyNGgtMi45MzJ6bS40MTcgMS4xOWgxLjY2MmwuMjE4LS42MjNoLTIuMDk4em0uNDE2IDEuMTkxaC44M2wuMjE4LS42MjNoLTEuMjY2em0uNDE0IDEuMTkybC4yMTctLjYyNGgtLjQzMnptLTEyLjQzMy0uMDA2bDQuNTc4LjAwNmMuNjIyIDAgMS4xOC0uMjM3IDEuNjAyLS42MjRoLTYuMTh6bTQuODYtM3YuNjI0aDIuMDkyYzAtLjIxNi0uMDMtLjQyNS0uMDgzLS42MjR6bS0zLjYxNi42MjRoMS44NjV2LS42MjRINi4yMTd6bTMuNjE3LTMuNTczaDIuMDA4Yy4wNTMtLjE5OS4wODMtLjQwOC4wODMtLjYyNEg5LjgzNHptLTMuNjE3IDBoMS44NjV2LS42MjRINi4yMTd6TTkuNTUgNy41MDdINC45NzN2LjYyNGg2LjE4YTIuMzYgMi4zNiAwIDAwLTEuNjAyLS42MjR6bTIuMDU2IDEuMTkxSDQuOTczdi42MjRoNi44ODRhMi4zODIgMi4zODIgMCAwMC0uMjUtLjYyNHptLTUuMzkgMi4zODJ2LjYyNGg0Ljg3Yy4yMDctLjE3Ni4zODItLjM4Ny41MTktLjYyNHptNC44NyAxLjE5MWgtNC44N3YuNjI0aDUuMzg5YTIuMzkgMi4zOSAwIDAwLS41MTktLjYyNHptLTYuMTE0IDMuMDA2aDYuNjM0Yy4xMS0uMTkzLjE5Ni0uNDAyLjI1LS42MjRINC45NzN6TTAgOC4xM2g0LjM1MnYtLjYyNEgwem0wIDEuMTkxaDQuMzUydi0uNjI0SDB6bTEuMjQzIDEuMTkxaDEuODY1di0uNjI0SDEuMjQzem0wIDEuMTkxaDEuODY1di0uNjI0SDEuMjQzem0wIDEuMTloMS44NjV2LS42MjNIMS4yNDN6bTAgMS4xOTJoMS44NjV2LS42MjRIMS4yNDN6TTAgMTUuMjc2aDQuMzUydi0uNjIzSDB6bTAgMS4xOTJoNC4zNTJ2LS42MjRIMFoiLz48L3N2Zz4%3D" alt="IBM — Introduction to Artificial Intelligence" />
+  <img src="https://img.shields.io/static/v1?label=IBM&amp;message=Generative%20AI%20for%20Customer%20Support&amp;color=4C1D95&amp;labelColor=1E1B4B&amp;style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTIzLjU0NCAxNS45OTNjLjAzOCAwIC4wNi0uMDE3LjA2LS4wNTN2LS4wMzZjMC0uMDM1LS4wMjItLjA1Mi0uMDYtLjA1MmgtLjA5di4xNHptLS4wOS4yNjJoLS4xMjF2LS40OThoLjIyNWMuMTEyIDAgLjE2OS4wNjYuMTY5LjE1NyAwIC4wNzktLjAzNi4xMjktLjA5LjE1bC4xMTEuMTloLS4xMzNsLS4wOTItLjE3aC0uMDd6bS40MzQtLjIyMnYtLjA2MmMwLS4yLS4xNTctLjM1Ny0uMzYzLS4zNTdhLjM1NS4zNTUgMCAwMC0uMzYzLjM1N3YuMDYyYzAgLjIuMTU2LjM1OC4zNjMuMzU4YS4zNTUuMzU1IDAgMDAuMzYzLS4zNTh6bS0uODM4LS4wM2MwLS4yOC4yMTItLjQ5Mi40NzUtLjQ5Mi4yNjQgMCAuNDc1LjIxMy40NzUuNDkxIDAgLjI3OS0uMjExLjQ5MS0uNDc1LjQ5MWEuNDc3LjQ3NyAwIDAxLS40NzUtLjQ5ek0xNi4yMSA4LjEzbC0uMjE2LS42MjRoLTMuNTZ2LjYyNHptLjQxMyAxLjE5bC0uMjE2LS42MjNoLTMuOTczdi42MjR6bTIuNjUgNy4xNDdoMy4xMDd2LS42MjRoLTMuMTA4em0wLTEuMTkyaDMuMTA3di0uNjIzaC0zLjEwOHptMC0xLjE5aDEuODY0di0uNjI0aC0xLjg2NXptMC0xLjE5MWgxLjg2NHYtLjYyNGgtMS44NjV6bTAtMS4xOTFoMS44NjR2LS42MjRoLTMuNTU1bC0uMTc1LjUwNC0uMTc1LS41MDRoLTMuNTU1di42MjRoMS44NjV2LS41NzRsLjIuNTc0aDMuMzNsLjItLjU3NHptMS44NjQtMS44MTVoLTMuMTQybC0uMjE3LjYyNGgzLjM1OXptLTcuNDYgMy4wMDZoMS44NjV2LS42MjRoLTEuODY1em0wIDEuMTloMS44NjV2LS42MjNoLTEuODY1em0tMS4yNDMgMS4xOTFoMy4xMDh2LS42MjNoLTMuMTA4em0wIDEuMTkyaDMuMTA4di0uNjI0aC0zLjEwOHptNi4zODYtOC45NjFsLS4yMTYuNjI0aDMuNzc2di0uNjI0em0tLjYyOSAxLjgxNWg0LjE5di0uNjI0aC0zLjk3NHptLTQuNTE0IDEuMTloMy4zNTlsLS4yMTYtLjYyM2gtMy4xNDN6bTIuNDgyIDIuMzgzaDIuNDk2bC4yMTgtLjYyNGgtMi45MzJ6bS40MTcgMS4xOWgxLjY2MmwuMjE4LS42MjNoLTIuMDk4em0uNDE2IDEuMTkxaC44M2wuMjE4LS42MjNoLTEuMjY2em0uNDE0IDEuMTkybC4yMTctLjYyNGgtLjQzMnptLTEyLjQzMy0uMDA2bDQuNTc4LjAwNmMuNjIyIDAgMS4xOC0uMjM3IDEuNjAyLS42MjRoLTYuMTh6bTQuODYtM3YuNjI0aDIuMDkyYzAtLjIxNi0uMDMtLjQyNS0uMDgzLS42MjR6bS0zLjYxNi42MjRoMS44NjV2LS42MjRINi4yMTd6bTMuNjE3LTMuNTczaDIuMDA4Yy4wNTMtLjE5OS4wODMtLjQwOC4wODMtLjYyNEg5LjgzNHptLTMuNjE3IDBoMS44NjV2LS42MjRINi4yMTd6TTkuNTUgNy41MDdINC45NzN2LjYyNGg2LjE4YTIuMzYgMi4zNiAwIDAwLTEuNjAyLS42MjR6bTIuMDU2IDEuMTkxSDQuOTczdi42MjRoNi44ODRhMi4zODIgMi4zODIgMCAwMC0uMjUtLjYyNHptLTUuMzkgMi4zODJ2LjYyNGg0Ljg3Yy4yMDctLjE3Ni4zODItLjM4Ny41MTktLjYyNHptNC44NyAxLjE5MWgtNC44N3YuNjI0aDUuMzg5YTIuMzkgMi4zOSAwIDAwLS41MTktLjYyNHptLTYuMTE0IDMuMDA2aDYuNjM0Yy4xMS0uMTkzLjE5Ni0uNDAyLjI1LS42MjRINC45NzN6TTAgOC4xM2g0LjM1MnYtLjYyNEgwem0wIDEuMTkxaDQuMzUydi0uNjI0SDB6bTEuMjQzIDEuMTkxaDEuODY1di0uNjI0SDEuMjQzem0wIDEuMTkxaDEuODY1di0uNjI0SDEuMjQzem0wIDEuMTloMS44NjV2LS42MjNIMS4yNDN6bTAgMS4xOTJoMS44NjV2LS42MjRIMS4yNDN6TTAgMTUuMjc2aDQuMzUydi0uNjIzSDB6bTAgMS4xOTJoNC4zNTJ2LS42MjRIMFoiLz48L3N2Zz4%3D" alt="IBM — Generative AI for Customer Support" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=Google&amp;message=AI%20Essentials&amp;color=4C1D95&amp;labelColor=1E1B4B&amp;style=for-the-badge&amp;logo=google&amp;logoColor=white" alt="Google — Google AI Essentials" />
+</p>
+
+## GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AksaNexus77&amp;show_icons=true&amp;rank_icon=github&amp;hide=contribs&amp;border_color=2A2350&amp;border_radius=12&amp;title_color=C4B5FD&amp;icon_color=A78BFA&amp;text_color=E5E7EB&amp;bg_color=120F26&amp;ring_color=8B5CF6&amp;disable_animations=true&amp;custom_title=GitHub%20Analytics" height="170" alt="Akbar Ali's GitHub analytics: total stars, commits, pull requests, and issues" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AksaNexus77&amp;layout=compact&amp;langs_count=6&amp;card_width=300&amp;border_color=2A2350&amp;border_radius=12&amp;title_color=C4B5FD&amp;text_color=E5E7EB&amp;bg_color=120F26&amp;disable_animations=true" height="170" alt="Most used languages across Akbar Ali's public repositories" />
+</p>
+
+<p align="center"><sub>Live public GitHub data · commit count covers the last year · top languages across public repositories</sub></p>
+
+## Contribution Activity
+
+<p align="center">
+  <a href="https://github.com/AksaNexus77">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AksaNexus77&amp;bg_color=120F26&amp;color=A1A1AA&amp;title_color=C4B5FD&amp;line=8B5CF6&amp;point=C4B5FD&amp;area=true&amp;area_color=8B5CF6&amp;grid=true&amp;border_color=2A2350&amp;radius=12&amp;days=31&amp;height=340" width="100%" alt="Akbar Ali's GitHub contribution graph for the last 31 days" />
+  </a><br />
+  <sub>Last 31 days · <a href="https://github.com/AksaNexus77">view full contribution history on GitHub</a></sub>
+</p>
+
+<details>
+<summary>Static full-year contribution heatmap (fallback)</summary>
+<br />
+<p align="center">
+  <a href="https://github.com/AksaNexus77">
+    <img src="https://ghchart.rshah.org/8b5cf6/AksaNexus77" width="100%" alt="Akbar Ali's GitHub contribution heatmap for the last year" />
+  </a>
+</p>
+</details>
+
+## Leadership &amp; Organizations
+
+| Organization | Role |
+| --- | --- |
+| [IEEE AWKUM Student Branch](https://www.linkedin.com/company/ieeeawkum/) | Founding Director · General Secretary |
+| [Afrium](https://www.afrium.agency/) | Founding Campus Ambassador |
+| [DAISC Pakistan](https://www.linkedin.com/company/daisc-pk-dream-ai-student-community/) | Campus Ambassador |
+
+## Education
+
+| Institution | Degree | Expected Graduation |
+| --- | --- | --- |
+| Abdul Wali Khan University Mardan (AWKUM) | Bachelor of Science in Artificial Intelligence | 2027 |
+
+## Contact
+
+<p align="center">
+  <a href="https://github.com/AksaNexus77"><img src="https://img.shields.io/static/v1?label=GitHub&amp;message=AksaNexus77&amp;color=6D28D9&amp;labelColor=1E1B4B&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub: AksaNexus77" /></a>
+  <a href="https://www.linkedin.com/in/aksanexus7"><img src="https://img.shields.io/static/v1?label=LinkedIn&amp;message=Akbar%20Ali&amp;color=6D28D9&amp;labelColor=1E1B4B&amp;style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn: Akbar Ali" /></a>
+  <a href="mailto:akbaralillc02@gmail.com"><img src="https://img.shields.io/static/v1?label=Email&amp;message=akbaralillc02%40gmail.com&amp;color=6D28D9&amp;labelColor=1E1B4B&amp;style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email: akbaralillc02@gmail.com" /></a>
+</p>
+
+<p align="center">
+  <sub>Feel free to reach out about AI/ML projects, collaboration, or student tech communities.</sub>
+</p>
