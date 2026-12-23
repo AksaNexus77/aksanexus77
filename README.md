@@ -35,8 +35,8 @@ I learn best by building and experimenting. That curiosity has taken me from dat
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cpp,js,html,css&amp;theme=dark" />
-    <img src="https://skillicons.dev/icons?i=py,cpp,js,html,css&amp;theme=light" alt="Python, C++, JavaScript, HTML5, CSS3" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Ccpp%2Cjs%2Chtml%2Ccss&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=py%2Ccpp%2Cjs%2Chtml%2Ccss&amp;theme=light" alt="Python, C++, JavaScript, HTML5, CSS3" />
   </picture>
 </p>
 
@@ -46,8 +46,8 @@ I learn best by building and experimenting. That curiosity has taken me from dat
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow&amp;theme=dark" />
-    <img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow&amp;theme=light" alt="scikit-learn, PyTorch, TensorFlow" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=sklearn%2Cpytorch%2Ctensorflow&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=sklearn%2Cpytorch%2Ctensorflow&amp;theme=light" alt="scikit-learn, PyTorch, TensorFlow" />
   </picture>
 </p>
 
@@ -57,8 +57,8 @@ I learn best by building and experimenting. That curiosity has taken me from dat
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flask,arduino,unity&amp;theme=dark" />
-    <img src="https://skillicons.dev/icons?i=flask,arduino,unity&amp;theme=light" alt="Flask, Arduino, Unity" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flask%2Carduino%2Cunity&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=flask%2Carduino%2Cunity&amp;theme=light" alt="Flask, Arduino, Unity" />
   </picture>
 </p>
 
@@ -68,8 +68,8 @@ I learn best by building and experimenting. That curiosity has taken me from dat
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,vscode&amp;theme=dark" />
-    <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode&amp;theme=light" alt="Git, GitHub, GitHub Actions, VS Code" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cgithubactions%2Cvscode&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=git%2Cgithub%2Cgithubactions%2Cvscode&amp;theme=light" alt="Git, GitHub, GitHub Actions, VS Code" />
   </picture>
 </p>
 
