@@ -7,12 +7,19 @@
 <h1 align="center">Akbar Ali</h1>
 
 <p align="center">
-  <strong>BS Artificial Intelligence Student · Aspiring AI/ML Engineer</strong><br />
-  Abdul Wali Khan University Mardan (AWKUM) · Expected Graduation 2027
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=600&amp;size=24&amp;duration=4200&amp;pause=1400&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=52&amp;lines=BS%20Artificial%20Intelligence%20Student%3BAspiring%20AI%2FML%20Engineer%3BExploring%20Large%20Language%20Models%3BBuilding%20Intelligent%20Systems" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=600&amp;size=24&amp;duration=4200&amp;pause=1400&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=52&amp;lines=BS%20Artificial%20Intelligence%20Student%3BAspiring%20AI%2FML%20Engineer%3BExploring%20Large%20Language%20Models%3BBuilding%20Intelligent%20Systems" alt="BS Artificial Intelligence Student · Aspiring AI/ML Engineer · Exploring Large Language Models · Building Intelligent Systems" />
+  </picture>
 </p>
 
 <p align="center">
+  Abdul Wali Khan University Mardan (AWKUM) · Expected Graduation 2027<br />
   <em>Learning to build practical AI systems — from machine learning models and LLM fundamentals to hardware-connected digital twins.</em>
+</p>
+
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Abstract AI banner with a neural network of connected nodes and flowing signal pulses" />
 </p>
 
 ## About Me
@@ -127,17 +134,31 @@ Alongside my studies, I'm involved with student and technical communities:
 ## Contribution Activity
 
 <p align="center">
+  <a href="https://github.com/AksaNexus77">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AksaNexus77&amp;bg_color=0d1117&amp;color=8b949e&amp;title_color=e6edf3&amp;line=58a6ff&amp;point=58a6ff&amp;area=true&amp;area_color=58a6ff&amp;grid=true&amp;hide_border=true&amp;days=31" />
+      <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AksaNexus77&amp;bg_color=ffffff&amp;color=57606a&amp;title_color=1f2328&amp;line=0969da&amp;point=0969da&amp;area=true&amp;area_color=0969da&amp;grid=true&amp;hide_border=true&amp;days=31" width="100%" alt="Animated line graph of Akbar Ali's GitHub contributions over the last 31 days" />
+    </picture>
+  </a><br />
+  <sub>Last 31 days · <a href="https://github.com/AksaNexus77">view full contribution history on GitHub</a></sub>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=AksaNexus77&amp;hide_border=true&amp;theme=github-dark" />
     <img src="https://streak-stats.demolab.com/?user=AksaNexus77&amp;hide_border=true&amp;theme=default" alt="Akbar Ali's contribution streak and totals" />
   </picture>
 </p>
 
+<details>
+<summary>Static full-year contribution heatmap (fallback)</summary>
+<br />
 <p align="center">
   <a href="https://github.com/AksaNexus77">
     <img src="https://ghchart.rshah.org/3b82f6/AksaNexus77" width="100%" alt="Akbar Ali's GitHub contribution chart for the last year" />
   </a>
 </p>
+</details>
 
 ## Contact
 
