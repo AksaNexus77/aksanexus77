@@ -158,7 +158,7 @@ A learning-by-building repository that implements **language-model foundations f
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AksaNexus77&amp;layout=compact&amp;langs_count=6&amp;card_width=300&amp;border_color=2A2350&amp;border_radius=12&amp;title_color=C4B5FD&amp;text_color=E5E7EB&amp;bg_color=120F26&amp;disable_animations=true" height="170" alt="Most used languages across Akbar Ali's public repositories" />
 </p>
 
-<p align="center"><sub>Live public GitHub data · commits cover the last year · top languages across public repos · rank grade is github-readme-stats' own score, not official GitHub · streak uses Asia/Karachi time</sub></p>
+<p align="center"><sub>Live public GitHub data · commits cover the last year · top languages across public repos<br />Rank grade is github-readme-stats' own score (not official GitHub) · streak uses Asia/Karachi time</sub></p>
 
 ## Contribution Activity
 
