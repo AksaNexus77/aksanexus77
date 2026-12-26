@@ -150,15 +150,15 @@ A learning-by-building repository that implements **language-model foundations f
 ## GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AksaNexus77&amp;show_icons=true&amp;hide=contribs&amp;border_color=2A2350&amp;border_radius=12&amp;title_color=C4B5FD&amp;icon_color=A78BFA&amp;text_color=E5E7EB&amp;bg_color=120F26&amp;ring_color=8B5CF6&amp;disable_animations=true&amp;custom_title=GitHub%20Analytics" height="170" alt="Akbar Ali's GitHub analytics: rank grade, total stars, commits, pull requests, and issues" />
+  <img src="assets/github-stats.svg" width="495" height="195" alt="Akbar Ali's GitHub analytics: total stars earned, total commits, pull requests, and issues" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=AksaNexus77&amp;border=2A2350&amp;border_radius=12&amp;background=120F26&amp;stroke=2A2350&amp;ring=8B5CF6&amp;fire=8B5CF6&amp;currStreakNum=E5E7EB&amp;sideNums=E5E7EB&amp;currStreakLabel=C4B5FD&amp;sideLabels=A78BFA&amp;dates=A1A1AA&amp;excludeDaysLabel=A1A1AA&amp;card_height=170&amp;disable_animations=true&amp;timezone=Asia%2FKarachi" alt="Akbar Ali's GitHub streak: total contributions, current streak in days, and longest streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AksaNexus77&amp;layout=compact&amp;langs_count=6&amp;card_width=300&amp;border_color=2A2350&amp;border_radius=12&amp;title_color=C4B5FD&amp;text_color=E5E7EB&amp;bg_color=120F26&amp;disable_animations=true" height="170" alt="Most used languages across Akbar Ali's public repositories" />
+  <img src="assets/github-streak.svg" width="495" height="195" alt="Akbar Ali's GitHub streak: total contributions, current streak in days, and longest streak" />
+  <img src="assets/top-languages.svg" width="320" height="195" alt="Most used languages across Akbar Ali's public repositories" />
 </p>
 
-<p align="center"><sub>Live public GitHub data · commits cover the last year · top languages across public repos<br />Rank grade is github-readme-stats' own score (not official GitHub) · streak uses Asia/Karachi time</sub></p>
+<p align="center"><sub>Auto-refreshed daily from GitHub APIs · counts cover contributions and owned public repositories<br />Streaks follow the GitHub contribution calendar; top languages cover non-fork public repositories</sub></p>
 
 ## Contribution Activity
 
