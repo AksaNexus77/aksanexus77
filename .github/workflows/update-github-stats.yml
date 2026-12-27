@@ -2,7 +2,9 @@ name: Update GitHub stats cards
 
 on:
   schedule:
-    - cron: "17 3 * * *"
+    # 00:10 and 12:10 Pakistan time (UTC+5), so cards stay fresh twice a day
+    - cron: "10 19 * * *"
+    - cron: "10 7 * * *"
   workflow_dispatch:
 
 permissions:
