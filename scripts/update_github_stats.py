@@ -6,6 +6,7 @@ from __future__ import annotations
 import datetime as dt
 import html
 import json
+import math
 import os
 import subprocess
 import urllib.request
@@ -39,6 +40,7 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
       totalCommitContributions
       totalPullRequestContributions
       totalIssueContributions
+      totalPullRequestReviewContributions
       contributionCalendar {
         totalContributions
         weeks { contributionDays { date contributionCount } }
@@ -90,7 +92,7 @@ def graphql(query: str, variables: dict, token: str) -> dict:
 
 
 def collect_contributions(created_at: str, now: dt.datetime, token: str) -> tuple[dict, dict]:
-    totals = {"commits": 0, "prs": 0, "issues": 0, "contributions": 0}
+    totals = {"commits": 0, "prs": 0, "issues": 0, "reviews": 0, "contributions": 0}
     days: dict[str, int] = {}
     cursor = dt.datetime.combine(
         dt.date.fromisoformat(created_at[:10]), dt.time.min, tzinfo=dt.timezone.utc
@@ -110,6 +112,7 @@ def collect_contributions(created_at: str, now: dt.datetime, token: str) -> tupl
         totals["commits"] += collection["totalCommitContributions"]
         totals["prs"] += collection["totalPullRequestContributions"]
         totals["issues"] += collection["totalIssueContributions"]
+        totals["reviews"] += collection["totalPullRequestReviewContributions"]
         calendar = collection["contributionCalendar"]
         totals["contributions"] += calendar["totalContributions"]
         for week in calendar["weeks"]:
@@ -199,18 +202,51 @@ def svg_header(width: int, height: int, title: str, desc: str, updated: str) -> 
     )
 
 
-def stats_svg(stats: dict, updated: str) -> str:
+def calculate_rank(
+    commits: int,
+    prs: int,
+    issues: int,
+    reviews: int,
+    stars: int,
+    followers: int,
+) -> dict:
+    """Rank formula adapted from github-readme-stats, using all-time commit median."""
+    def exp_cdf(x: float) -> float:
+        return 1 - 2 ** -x
+
+    def log_normal_cdf(x: float) -> float:
+        return x / (1 + x)
+
+    weighted = [
+        (2, exp_cdf(commits / 1000)),
+        (3, exp_cdf(prs / 50)),
+        (1, exp_cdf(issues / 25)),
+        (1, exp_cdf(reviews / 2)),
+        (4, log_normal_cdf(stars / 50)),
+        (1, log_normal_cdf(followers / 10)),
+    ]
+    total_weight = sum(weight for weight, _ in weighted)
+    percentile = (1 - sum(weight * score for weight, score in weighted) / total_weight) * 100
+    thresholds = [1, 12.5, 25, 37.5, 50, 62.5, 75, 87.5, 100]
+    levels = ["S", "A+", "A", "A-", "B+", "B", "B-", "C+", "C"]
+    level = next((lvl for lvl, limit in zip(levels, thresholds) if percentile <= limit), levels[-1])
+    return {"level": level, "percentile": percentile}
+
+
+def stats_svg(stats: dict, rank: dict, updated: str) -> str:
     desc = (
         f"{stats['stars']} total stars, {stats['commits']} total commits, "
-        f"{stats['prs']} pull requests, {stats['issues']} issues. Updated {updated}."
+        f"{stats['prs']} pull requests, {stats['issues']} issues, "
+        f"rank {rank['level']}. Updated {updated}."
     )
-    parts = [svg_header(495, 195, "GitHub Analytics", desc, updated)]
-    parts.append(f'  <line x1="249.5" y1="60" x2="249.5" y2="180" stroke="{BORDER}"/>\n')
+    parts = [svg_header(580, 195, "GitHub Analytics", desc, updated)]
+    parts.append(f'  <line x1="235" y1="60" x2="235" y2="180" stroke="{BORDER}"/>\n')
+    parts.append(f'  <line x1="446" y1="60" x2="446" y2="180" stroke="{BORDER}"/>\n')
     items = [
         ("Total Stars Earned", stats["stars"], 28, 38, 76, 108),
-        ("Total Commits", stats["commits"], 264, 274, 76, 108),
+        ("Total Commits", stats["commits"], 239, 249, 76, 108),
         ("Total Pull Requests", stats["prs"], 28, 38, 144, 176),
-        ("Total Issues", stats["issues"], 264, 274, 144, 176),
+        ("Total Issues", stats["issues"], 239, 249, 144, 176),
     ]
     for label, value, bar_x, text_x, label_y, value_y in items:
         parts.append(
@@ -220,6 +256,23 @@ def stats_svg(stats: dict, updated: str) -> str:
             f'  <text x="{text_x}" y="{value_y}" fill="{TEXT}" font-family="{FONT}" '
             f'font-size="27" font-weight="700">{value}</text>\n'
         )
+    cx, cy, radius = 513, 120, 40
+    circumference = 2 * math.pi * radius
+    progress = max(0.0, min(100.0, 100 - rank["percentile"]))
+    parts.append(
+        f'  <circle cx="{cx}" cy="{cy}" r="{radius}" fill="none" stroke="{BORDER}" stroke-width="6"/>\n'
+    )
+    if progress > 0:
+        arc = circumference * progress / 100
+        parts.append(
+            f'  <circle cx="{cx}" cy="{cy}" r="{radius}" fill="none" stroke="{ACCENT}" '
+            f'stroke-width="6" stroke-linecap="round" stroke-dasharray="{arc:.2f} {circumference:.2f}" '
+            f'transform="rotate(-90 {cx} {cy})"/>\n'
+        )
+    parts.append(
+        f'  <text x="{cx}" y="{cy + 9}" fill="{TITLE}" font-family="{FONT}" font-size="26" '
+        f'font-weight="700" text-anchor="middle">{html.escape(rank["level"])}</text>\n'
+    )
     parts.append("</svg>\n")
     return "".join(parts)
 
@@ -289,6 +342,14 @@ def main() -> None:
     totals, days = collect_contributions(user["created_at"], now, token)
     current, longest = compute_streaks(days, today)
     stars, languages = collect_repos(token)
+    rank = calculate_rank(
+        commits=totals["commits"],
+        prs=totals["prs"],
+        issues=totals["issues"],
+        reviews=totals["reviews"],
+        stars=stars,
+        followers=user["followers"],
+    )
     updated = fmt_date(today)
     stats = {
         "stars": stars,
@@ -297,7 +358,7 @@ def main() -> None:
         "issues": totals["issues"],
     }
     outputs = {
-        "github-stats.svg": stats_svg(stats, updated),
+        "github-stats.svg": stats_svg(stats, rank, updated),
         "github-streak.svg": streak_svg(totals["contributions"], created, current, longest, updated),
         "top-languages.svg": langs_svg(languages, updated),
     }
@@ -312,7 +373,8 @@ def main() -> None:
     print(
         f"stars={stars} commits={totals['commits']} prs={totals['prs']} "
         f"issues={totals['issues']} contributions={totals['contributions']} "
-        f"current_streak={current[0]} longest_streak={longest[0]}"
+        f"current_streak={current[0]} longest_streak={longest[0]} "
+        f"rank={rank['level']} ({rank['percentile']:.1f})"
     )
 
 

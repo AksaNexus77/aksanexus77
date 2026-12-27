@@ -150,7 +150,7 @@ A learning-by-building repository that implements **language-model foundations f
 ## GitHub Analytics
 
 <p align="center">
-  <img src="assets/github-stats.svg" width="495" height="195" alt="Akbar Ali's GitHub analytics: total stars earned, total commits, pull requests, and issues" />
+  <img src="assets/github-stats.svg" width="580" height="195" alt="Akbar Ali's GitHub analytics: total stars earned, total commits, pull requests, issues, and rank" />
 </p>
 
 <p align="center">
@@ -158,7 +158,7 @@ A learning-by-building repository that implements **language-model foundations f
   <img src="assets/top-languages.svg" width="320" height="195" alt="Most used languages across Akbar Ali's public repositories" />
 </p>
 
-<p align="center"><sub>Auto-refreshed daily from GitHub APIs · counts cover contributions and owned public repositories<br />Streaks follow the GitHub contribution calendar; top languages cover non-fork public repositories</sub></p>
+<p align="center"><sub>Auto-refreshed daily from GitHub APIs · counts cover contributions and owned public repositories<br />Streaks follow the GitHub contribution calendar; top languages cover non-fork public repositories<br />Rank ring is a profile score from stars, commits, PRs, issues, reviews and followers — not an official GitHub grade</sub></p>
 
 ## Contribution Activity
 
