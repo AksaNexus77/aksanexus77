@@ -1,6 +1,9 @@
 name: Update GitHub stats cards
 
 on:
+  push:
+    branches:
+      - main
   schedule:
     # 00:10 and 12:10 Pakistan time (UTC+5), so cards stay fresh twice a day
     - cron: "10 19 * * *"
