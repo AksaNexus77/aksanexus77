@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="195" viewBox="0 0 320 195" role="img" aria-labelledby="card-title card-desc">
   <title id="card-title">Top Languages</title>
-  <desc id="card-desc">Top languages across public repositories: Jupyter Notebook 63.7%, TypeScript 16.0%, Python 12.4%, Kotlin 2.5%, JavaScript 1.9%, HTML 1.4%. Updated Jan 1, 2027.</desc>
+  <desc id="card-desc">Top languages across public repositories: Jupyter Notebook 63.5%, TypeScript 16.0%, Python 12.4%, Kotlin 2.5%, JavaScript 2.2%, HTML 1.4%. Updated Jan 1, 2027.</desc>
   <rect x="0.5" y="0.5" width="319" height="194" rx="12" fill="#120F26" stroke="#2A2350"/>
   <text x="24" y="32" fill="#C4B5FD" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600">Top Languages</text>
   <text x="296" y="31" fill="#A1A1AA" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="10" text-anchor="end">Updated Jan 1, 2027</text>
@@ -8,8 +8,8 @@
   <circle cx="27" cy="64" r="4" fill="#DA5B0B"/>
   <text x="38" y="68" fill="#E5E7EB" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">Jupyter Notebook</text>
   <rect x="178" y="60" width="78" height="6" rx="3" fill="#241F3D"/>
-  <rect x="178" y="60" width="49.7" height="6" rx="3" fill="#DA5B0B"/>
-  <text x="296" y="68" fill="#A1A1AA" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11" text-anchor="end">63.7%</text>
+  <rect x="178" y="60" width="49.5" height="6" rx="3" fill="#DA5B0B"/>
+  <text x="296" y="68" fill="#A1A1AA" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11" text-anchor="end">63.5%</text>
   <circle cx="27" cy="84" r="4" fill="#3178C6"/>
   <text x="38" y="88" fill="#E5E7EB" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">TypeScript</text>
   <rect x="178" y="80" width="78" height="6" rx="3" fill="#241F3D"/>
@@ -29,7 +29,7 @@
   <text x="38" y="148" fill="#E5E7EB" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">JavaScript</text>
   <rect x="178" y="140" width="78" height="6" rx="3" fill="#241F3D"/>
   <rect x="178" y="140" width="2.0" height="6" rx="3" fill="#F1E05A"/>
-  <text x="296" y="148" fill="#A1A1AA" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11" text-anchor="end">1.9%</text>
+  <text x="296" y="148" fill="#A1A1AA" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11" text-anchor="end">2.2%</text>
   <circle cx="27" cy="164" r="4" fill="#E34C26"/>
   <text x="38" y="168" fill="#E5E7EB" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">HTML</text>
   <rect x="178" y="160" width="78" height="6" rx="3" fill="#241F3D"/>
